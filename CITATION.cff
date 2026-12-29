@@ -5,3 +5,4 @@ authors:
   - family-names: "Germán García"
     given-names: "Andrés"
 repository-code: "https://github.com/andrewgg19-cloud/German-Gamma"
+abstract: "Marco operacional para auditar la selección, la geometría probabilística y la interpretación de resultados estadísticos en ventanas y contextos definidos."

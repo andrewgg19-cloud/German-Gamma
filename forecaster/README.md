@@ -1,6 +1,8 @@
 # Germán Gamma y Forecaster
 
-Material de Andrés Germán García, conservado sin cambios desde [Sci-Data-Manuscripts](https://github.com/andrewgg19-cloud/Sci-Data-Manuscripts/tree/5a6a881255b369b6e1516aa23acc5ac7d6f137a3/Estadistica_y_probabilidad).
+Aquí GG identifica predicciones de radio fuera de pliegue ya calculadas. El script compara esas predicciones con Forecaster. Los errores y las puntuaciones de esta aplicación no estiman el [horizonte German-Gamma](../NUCLEO.md). El entrenamiento original queda fuera del script.
+
+Material de Andrés Germán García, procedente de [Sci-Data-Manuscripts](https://github.com/andrewgg19-cloud/Sci-Data-Manuscripts/tree/5a6a881255b369b6e1516aa23acc5ac7d6f137a3/Estadistica_y_probabilidad).
 
 - [Código de comparación](gg_forecaster_comparacion_completa.py)
 - [Datos de entrada: 897 planetas](datos_897_gg.csv)

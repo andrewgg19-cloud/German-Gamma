@@ -1,5 +1,7 @@
 # German Gamma, Forecaster y una combinación puntual: resta individual de incertidumbre de radio
 
+En este informe, GG identifica la predicción de radio utilizada en el contraste. El error individual no representa la sombra ni el horizonte del [marco general](../NUCLEO.md).
+
 ## Datos y método
 
 Se alinearon por nombre de planeta y sistema los 897 registros de `resultados_forecaster_897.csv` y `datos_897_gg.csv` (775 sistemas). Ambos modelos se evaluaron con la misma incertidumbre de radio reportada por objeto. La columna `radius_err_frac` representa una incertidumbre relativa aproximada del radio, simetrizada; **no puede identificarse rigurosamente como el error estándar muestral de cada planeta**, porque no disponemos de su número de mediciones independientes ni de las distribuciones originales de ajuste.
